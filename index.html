@@ -8,45 +8,146 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
 body{
-    margin:0;
-    background:#F5EFE7;
-    font-family:'Cormorant Garamond', serif;
-    color:#1a1a1a;
+font-family:'Cormorant Garamond', serif;
+background: linear-gradient(135deg,#1b0f14,#2c1119,#3a141f);
+color:#f5f1ec;
+overflow-x:hidden;
+}
+
+section{
+padding:100px 8%;
+}
+
+h1,h2,h3{
+letter-spacing:2px;
+text-transform:uppercase;
 }
 
 .hero{
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    flex-direction:column;
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:100vh;
 }
 
-h1{
-    font-size:4rem;
-    letter-spacing:0.2em;
-    color:#9C3B4C;
-    margin-bottom:20px;
+.hero-text{
+max-width:50%;
 }
 
-p{
-    font-size:1.3rem;
-    margin:5px 0;
+.hero h1{
+font-size:70px;
+color:#d4af37;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+color:#e8ddd4;
 }
 
 .btn{
-    margin-top:30px;
-    padding:12px 30px;
-    border:1px solid #9C3B4C;
-    text-decoration:none;
-    color:#9C3B4C;
-    letter-spacing:0.1em;
+margin-top:30px;
+display:inline-block;
+padding:12px 28px;
+border:1px solid #d4af37;
+color:#d4af37;
+text-decoration:none;
+transition:0.3s ease;
 }
+
 .btn:hover{
-    background:#9C3B4C;
-    color:white;
+background:#d4af37;
+color:#1b0f14;
+}
+
+.hero img{
+width:420px;
+border-radius:10px;
+box-shadow:0 20px 60px rgba(0,0,0,0.6);
+}
+
+.track-section{
+text-align:center;
+}
+
+.track-section h2{
+font-size:50px;
+color:#d4af37;
+margin-bottom:60px;
+}
+
+.track-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+.track-card{
+background:rgba(255,255,255,0.05);
+padding:40px;
+border:1px solid rgba(212,175,55,0.3);
+transition:0.4s ease;
+}
+
+.track-card:hover{
+transform:translateY(-10px);
+border-color:#d4af37;
+}
+
+.track-card h3{
+font-size:28px;
+color:#d4af37;
+margin-bottom:15px;
+}
+
+.track-card p{
+color:#e8ddd4;
+}
+
+.image-block{
+margin-top:40px;
+}
+
+.image-block img{
+width:100%;
+border-radius:8px;
+box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+
+.tour-section{
+background:#140a0e;
+}
+
+.tour-section h2{
+font-size:50px;
+color:#d4af37;
+margin-bottom:40px;
+text-align:center;
+}
+
+.tour-item{
+margin-bottom:30px;
+border-bottom:1px solid rgba(212,175,55,0.3);
+padding-bottom:20px;
+}
+
+.tour-item span{
+color:#d4af37;
+font-weight:600;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#0f070a;
+color:#bfa96f;
 }
 </style>
 </head>
@@ -54,16 +155,67 @@ p{
 <body>
 
 <section class="hero">
-    <h1>THE LIFE OF A SHOWBOY</h1>
-    <p>DELUXE EDITION</p>
-    <p>Divye Narang</p>
-    <p>MBA (Marketing) • Brand • Growth • IMC</p>
-    <a href="#next" class="btn">ENTER THE ERA</a>
+<div class="hero-text">
+<h1>THE LIFE OF A SHOWBOY</h1>
+<p>From a small town to global stages. Strategy. Brand. Culture. Impact.</p>
+<a href="#tracks" class="btn">ENTER THE ERA</a>
+</div>
+
+<img src="YOUR_HERO_IMAGE_URL_HERE">
 </section>
 
-<section id="next" style="height:100vh;display:flex;justify-content:center;align-items:center;">
-    <h2>Tracklist coming next…</h2>
+<section class="track-section" id="tracks">
+<h2>THE TRACKLIST</h2>
+
+<div class="track-grid">
+
+<div class="track-card">
+<h3>NEOMA – THE GLOBAL CHAPTER</h3>
+<p>MBA Exchange | Rouen, France | Sep 2025 – Dec 2025</p>
+<div class="image-block">
+<img src="YOUR_NEOMA_IMAGE_URL_HERE">
+</div>
+</div>
+
+<div class="track-card">
+<h3>FITWELL CLUB</h3>
+<p>Built from zero. 10K+ views in 24 hours. 180+ MBA participation.</p>
+<div class="image-block">
+<img src="YOUR_FITWELL_IMAGE_URL_HERE">
+</div>
+</div>
+
+<div class="track-card">
+<h3>PUBLIC RELATIONS ERA</h3>
+<p>50K+ reel views. ₹25K raised. 75K+ YouTube reach.</p>
+<div class="image-block">
+<img src="YOUR_PR_IMAGE_URL_HERE">
+</div>
+</div>
+
+</div>
 </section>
+
+<section class="tour-section">
+<h2>TOUR DATES</h2>
+
+<div class="tour-item">
+<span>2025</span> — NEOMA BUSINESS SCHOOL (FRANCE)
+</div>
+
+<div class="tour-item">
+<span>2025</span> — FITWELL CLUB
+</div>
+
+<div class="tour-item">
+<span>2024</span> — NMIMS PUBLIC RELATIONS COMMITTEE
+</div>
+
+</section>
+
+<footer>
+© 2026 Divye Narang — The Life of a Showboy
+</footer>
 
 </body>
 </html>
